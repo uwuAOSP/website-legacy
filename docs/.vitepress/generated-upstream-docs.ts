@@ -277,17 +277,6 @@ export const upstreamDocsSidebars = [
         "link": "/docs/SystemIcons/"
       }
     ]
-  },
-  {
-    "text": "uni",
-    "link": "/docs/uni/",
-    "collapsed": false,
-    "items": [
-      {
-        "text": "概览",
-        "link": "/docs/uni/"
-      }
-    ]
   }
 ]
 export const upstreamManifestBranches = [
