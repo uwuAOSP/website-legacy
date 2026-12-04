@@ -2,6 +2,7 @@
 import { nextTick, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useRoute } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
+import LegacyNotice from './LegacyNotice.vue'
 
 const route = useRoute()
 let observer: IntersectionObserver | undefined
@@ -113,4 +114,7 @@ onBeforeUnmount(() => {
 })
 </script>
 
-<template><DefaultTheme.Layout /></template>
+<template>
+  <DefaultTheme.Layout />
+  <LegacyNotice />
+</template>
